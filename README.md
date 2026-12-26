@@ -2,7 +2,7 @@
 
 **Minecraft 1.21.1 · NeoForge · Alpha 0.1.0 · CHRONED**
 
-[По-русски](README.ru.md) · [Report a bug](https://github.com/CHRONED/Create-Realism/issues/new/choose) · [License](LICENSE.md)
+[Report a bug](https://github.com/CHRONED/Create-Realism/issues/new/choose) [License](LICENSE.md)
 
 Create Realism is an unofficial add-on for [Create](https://modrinth.com/mod/create). It makes early power generation more challenging. Where you build a mill, how you support its axle and which gears you use all affect the machines you can run.
 
