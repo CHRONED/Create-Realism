@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "createrealism:block/wheel_speed_multiplier",
+      "y": 90
+    },
+    "axis=y": {
+      "model": "createrealism:block/wheel_speed_multiplier",
+      "x": 90
+    },
+    "axis=z": {
+      "model": "createrealism:block/wheel_speed_multiplier"
+    }
+  }
+}

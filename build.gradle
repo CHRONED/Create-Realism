@@ -1,0 +1,108 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.78'
+}
+
+version = mod_version
+group = mod_group_id
+base.archivesName = "CreateRealism-${minecraft_version}-NeoForge"
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenCentral()
+    maven { url = "https://maven.createmod.net" }
+    maven { url = "https://mvn.devos.one/snapshots" }
+    maven {
+        name = "Modrinth"
+        url = "https://api.modrinth.com/maven"
+        content { includeGroup "maven.modrinth" }
+    }
+}
+
+neoForge {
+    version = project.neo_version
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+    runs {
+        client {
+            client()
+            jvmArguments.addAll '-Xmx2G', '-Xms512M'
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        gameTestServer {
+            type = "gameTestServer"
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        data {
+            data()
+            programArguments.addAll '--mod', project.mod_id, '--all',
+                    '--output', file('src/generated/resources/').getAbsolutePath(),
+                    '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+    }
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+configurations {
+    streamsJar {
+        canBeConsumed = false
+        transitive = false
+    }
+}
+
+def streamsMod = "maven.modrinth:oLS8HdJ1:${streams_version}"
+
+// Streams ships Reflowing Core as a nested JAR. Only its API is needed to compile.
+def coreDirectory = layout.buildDirectory.dir('reflowingCore')
+def extractReflowingCore = tasks.register('extractReflowingCore', Sync) {
+    from { zipTree(configurations.streamsJar.singleFile) }
+    include 'META-INF/jarjar/ReflowingCore-*.jar'
+    into coreDirectory
+}
+
+dependencies {
+    streamsJar streamsMod
+    runtimeOnly streamsMod
+    compileOnly fileTree(coreDirectory).builtBy(extractReflowingCore)
+
+    implementation("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
+    implementation("net.createmod.ponder:ponder-neoforge:${ponder_version}+mc${minecraft_version}")
+    compileOnly("dev.engine-room.flywheel:flywheel-neoforge-api-${minecraft_version}:${flywheel_version}")
+    runtimeOnly("dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}")
+    implementation("com.tterrag.registrate:Registrate:${registrate_version}")
+}
+
+def generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    def propertiesToExpand = [minecraft_version: minecraft_version, neo_version: neo_version,
+                              loader_version_range: loader_version_range, create_version_range: create_version_range,
+                              reflowing_version_range: reflowing_version_range,
+                              mod_id: mod_id, mod_name: mod_name, mod_license: mod_license,
+                              mod_version: mod_version, mod_authors: mod_authors, mod_description: mod_description]
+    inputs.properties propertiesToExpand
+    expand propertiesToExpand
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+
+sourceSets.main.resources {
+    srcDir 'src/generated/resources'
+    srcDir generateModMetadata
+    exclude '.cache/**'
+}
+neoForge.ideSyncTask generateModMetadata
+
+jar {
+    from 'LICENSE.md'
+    exclude "assets/${mod_id}/lang/default/**"
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}

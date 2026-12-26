@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a problem with Create Realism
+title: "[Bug] "
+body:
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions
+      description: Include the exact versions from the Mods screen.
+      value: |
+        Minecraft
+        NeoForge
+        Create Realism
+        Create
+        Streams Reflowing
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Singleplayer
+        - Multiplayer
+        - Both
+        - Startup
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce this?
+      description: Include the block layout, what you expected and what actually happened. Screenshots of the setup or Engineer’s Goggles can help.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Include relevant log lines or wheel readings if available. Remove personal data, server addresses and tokens before posting.

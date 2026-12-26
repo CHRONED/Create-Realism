@@ -1,0 +1,17 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "createrealism:block/brass_cogwheel",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "createrealism:block/brass_cogwheel"
+    },
+    "axis=z": {
+      "model": "createrealism:block/brass_cogwheel",
+      "x": 90,
+      "y": 180
+    }
+  }
+}

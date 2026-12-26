@@ -1,0 +1,41 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: temurin
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build with Java 21
+        run: ./gradlew --no-daemon build
+      - name: Verify the public JAR
+        shell: bash
+        run: |
+          set -euo pipefail
+          jars=(build/libs/CreateRealism-*.jar)
+          test "${#jars[@]}" -eq 1
+          jar="${jars[0]}"
+          unzip -p "$jar" LICENSE.md | cmp - LICENSE.md
+          unzip -p "$jar" META-INF/neoforge.mods.toml | grep -Fx 'license = "Create Realism License"'
+          unzip -Z1 "$jar" > "$RUNNER_TEMP/entries"
+          if grep -E '(^local/|\.bbmodel$|/(bearing_face|gearbox|main_drive|multiplier_casing|multiplier_side|reinforced_cogwheel|side_water_drive)\.png$)' "$RUNNER_TEMP/entries"; then
+            echo "Local artwork is present in the public JAR."
+            exit 1
+          fi

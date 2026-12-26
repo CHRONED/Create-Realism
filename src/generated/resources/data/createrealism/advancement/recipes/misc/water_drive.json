@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_large_water_wheel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "create:large_water_wheel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "createrealism:water_drive"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_water_wheel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "create:water_wheel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_water_wheel",
+      "has_large_water_wheel"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "createrealism:water_drive"
+    ]
+  }
+}

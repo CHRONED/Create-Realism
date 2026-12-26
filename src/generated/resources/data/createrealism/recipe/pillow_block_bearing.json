@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "create:iron_sheet"
+    },
+    "Z": {
+      "item": "create:zinc_ingot"
+    }
+  },
+  "pattern": [
+    " Z ",
+    "ZIZ",
+    " Z "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createrealism:pillow_block_bearing"
+  }
+}
