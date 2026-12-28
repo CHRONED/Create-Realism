@@ -20,7 +20,7 @@ Any separate reuse or modification of CHRONED’s original artwork requires perm
 
 ## Third-party materials and notices
 
-- Create artwork. Copyright (c) The Create Team / The Creators of Create. All rights reserved. The public build references textures supplied by the installed Create mod. No independent license to Create artwork is granted here. [Create 6.0.10 license](https://github.com/Creators-of-Create/Create/blob/mc1.21.1-6.0.10/LICENSE.md).
+- Create artwork. Copyright (c) The Create Team / The Creators of Create. All rights reserved. CHRONED adapted some Create textures for use in Create: Sweat & Gears. Unmodified Create textures are loaded from the installed Create mod. No independent license to Create artwork is granted here. [Create 6.0.10 license](https://github.com/Creators-of-Create/Create/blob/mc1.21.1-6.0.10/LICENSE.md).
 - To the extent this project incorporates MIT-licensed code from Create, that code is covered by the MIT License below. Copyright (c) The Create Team / The Creators of Create.
 - Create, Streams Reflowing and Reflowing Core are separate dependencies. Their authors retain their respective rights.
 
