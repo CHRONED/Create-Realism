@@ -51,7 +51,7 @@ public final class WaterfallLocateCommand {
         }
         SEARCHES.removeIf(job -> job.src.getEntity() == src.getEntity());
         SEARCHES.addLast(new Search(src, waters, radius));
-        src.sendSystemMessage(Component.literal("CR • Ищу крупный водопад в радиусе " + radius + " блоков…")
+        src.sendSystemMessage(Component.literal("S&G • Ищу крупный водопад в радиусе " + radius + " блоков…")
                 .withStyle(ChatFormatting.AQUA));
         return 1;
     }
@@ -144,7 +144,7 @@ public final class WaterfallLocateCommand {
                 return;
             }
             long distance = Math.round(Math.sqrt(pool.distanceSq()));
-            src.sendSystemMessage(Component.literal("CR • Водопад по плану Streams • высота " + pool.drop()
+            src.sendSystemMessage(Component.literal("S&G • Водопад по плану Streams • высота " + pool.drop()
                     + " бл. • расстояние " + distance + " бл.").withStyle(ChatFormatting.AQUA));
             String tp = "/tp @s " + pool.x() + " " + (pool.y() + 1) + " " + pool.z();
             var coords = Component.literal("[" + pool.x() + ", " + pool.y() + ", " + pool.z() + "]")

@@ -101,7 +101,7 @@ public final class WheelDebugCommand {
         var bonus = drive.bonus();
         double rpm = drive.direction() * nominalRpm * bonus.rpm;
         var lines = new ArrayList<String>();
-        lines.add(fmt("CR • %s колесо [%s] • ось %s", large ? "Большое" : "Малое", pos.toShortString(), axis));
+        lines.add(fmt("S&G • %s колесо [%s] • ось %s", large ? "Большое" : "Малое", pos.toShortString(), axis));
         lines.add(assembled ? "Мультиблок собран" : "Мультиблок не собран. ПКМ ключом по приводу или мультипликатору");
         lines.add(level.dimension().location() + " • у ступицы " + biomeAt(level, pos));
         if (!waterBiomes.isEmpty()) {

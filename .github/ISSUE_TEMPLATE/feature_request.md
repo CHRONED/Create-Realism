@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest a change to Create Realism
+about: "Suggest a change to Create: Sweat & Gears"
 title: "[Idea] "
 ---
 

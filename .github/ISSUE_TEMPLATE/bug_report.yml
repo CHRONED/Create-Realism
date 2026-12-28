@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a problem with Create Realism
+description: "Report a problem with Create: Sweat & Gears"
 title: "[Bug] "
 body:
   - type: textarea
@@ -10,7 +10,7 @@ body:
       value: |
         Minecraft
         NeoForge
-        Create Realism
+        Create: Sweat & Gears
         Create
         Streams Reflowing
     validations:

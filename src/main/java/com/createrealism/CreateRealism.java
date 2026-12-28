@@ -10,7 +10,10 @@ import com.simibubi.create.foundation.item.TooltipModifier;
 import com.tterrag.registrate.providers.ProviderType;
 import net.createmod.catnip.lang.FontHelper;
 import net.createmod.ponder.foundation.PonderIndex;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.CreativeModeTab;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
@@ -32,9 +35,12 @@ public final class CreateRealism {
 
     public CreateRealism(IEventBus modBus) {
         REGISTRATE.registerEventListeners(modBus);
-        REGISTRATE.setCreativeTab(REGISTRATE.defaultCreativeTab("create_realism", builder -> builder
+        var tab = REGISTRATE.generic("create_realism", Registries.CREATIVE_MODE_TAB, () -> CreativeModeTab.builder()
+                .title(Component.translatable("itemGroup.createrealism.create_realism"))
                 .icon(() -> AllBlocks.BRASS_COGWHEEL.asStack())
-                .build()).register());
+                .build()).register();
+        REGISTRATE.defaultCreativeTab(tab.getKey());
+        REGISTRATE.setCreativeTab(tab);
         AllBlocks.register();
         AllBlockEntityTypes.register();
         registerTranslations();

@@ -5,7 +5,7 @@ plugins {
 
 version = mod_version
 group = mod_group_id
-base.archivesName = "CreateRealism-${minecraft_version}-NeoForge"
+base.archivesName = "${rootProject.name}-${minecraft_version}-NeoForge"
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 repositories {

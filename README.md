@@ -1,8 +1,8 @@
-# Create Realism
+# Create: Sweat & Gears
 
-[Report a bug](https://github.com/CHRONED/Create-Realism/issues/new/choose) [License](LICENSE.md)
+[Report a bug](https://github.com/CHRONED/Create-Sweat-and-Gears/issues/new/choose) [License](LICENSE.md)
 
-Create Realism is an unofficial add-on for [Create](https://modrinth.com/mod/create). It makes early power generation more challenging. Where you build a mill, how you support its axle and which gears you use all affect the machines you can run.
+Create: Sweat & Gears is an unofficial add-on for [Create](https://modrinth.com/mod/create). It makes early power generation more challenging. Where you build a mill, how you support its axle and which gears you use all affect the machines you can run.
 
 ## Install
 
@@ -16,7 +16,7 @@ Install the mod and its dependencies on both the client and the server. These ar
 | [Create](https://modrinth.com/mod/create) | 6.0.10 |
 | [Streams Reflowing](https://modrinth.com/mod/oLS8HdJ1/version/qAtzf8W8) | 3.0.0-pre218, includes Reflowing Core |
 
-Put `CreateRealism-1.21.1-NeoForge-0.1.0.jar` in the `mods` folder. If you played a development build, back up your world first. The alpha uses the `createrealism` namespace and does not migrate items or blocks from earlier test builds.
+Put `CreateSweatAndGears-1.21.1-NeoForge-0.1.0.jar` in the `mods` folder. When updating, remove the previous JAR first. Both names use the same mod ID. If you played a development build, back up your world first. The alpha uses the `createrealism` namespace and does not migrate items or blocks from earlier test builds.
 
 ## Build your first mill
 
@@ -39,7 +39,7 @@ Hold **W** over supported items for Ponder tutorials in English or Russian.
 
 - `/cr debug wheel` inspects the wheel under the crosshair. Append `full` for a detailed report.
 - `/cr locate waterfall [radius]` searches the Streams Reflowing plan. The default radius is 2048 blocks.
-- Include your mod versions, block layout and reproduction steps in [bug reports](https://github.com/CHRONED/Create-Realism/issues).
+- Include your mod versions, block layout and reproduction steps in [bug reports](https://github.com/CHRONED/Create-Sweat-and-Gears/issues).
 
 ## Build from source
 
@@ -49,4 +49,4 @@ After changing recipes, registrations or Ponder text, run `./gradlew runData` an
 
 ## License and credits
 
-Original code is available under MIT. Separate terms cover artwork and modpack redistribution. See the [Create Realism License](LICENSE.md) for the full terms and third-party credits.
+Original code is available under MIT. Separate terms cover artwork and modpack redistribution. See the [Create: Sweat & Gears License](LICENSE.md) for the full terms and third-party credits.

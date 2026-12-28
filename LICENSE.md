@@ -1,6 +1,6 @@
-# Create Realism License
+# Create: Sweat & Gears License
 
-This license covers Create Realism by CHRONED. The terms depend on the material. Third-party rights and notices are listed below.
+This license covers Create: Sweat & Gears by CHRONED. The terms depend on the material. Third-party rights and notices are listed below.
 
 ## Original code, build scripts, data and documentation
 
@@ -12,9 +12,9 @@ The original source code, build scripts, recipes, data, translations and documen
 
 Copyright (c) 2026 CHRONED. All rights reserved except as expressly permitted here.
 
-This section covers only CHRONED’s own rights in original textures, models, visual scene layouts and other original artwork. You may download, install, run and display these materials as part of Create Realism, including on multiplayer servers. You may show the mod in screenshots, videos and streams.
+This section covers only CHRONED’s own rights in original textures, models, visual scene layouts and other original artwork. You may download, install, run and display these materials as part of Create: Sweat & Gears, including on multiplayer servers. You may show the mod in screenshots, videos and streams.
 
-You may include an unmodified official release of Create Realism in a free modpack, with its license and notices intact. Linking to the official release is encouraged. This permission covers only rights held by CHRONED. Distribution of any third-party material remains subject to its own terms.
+You may include an unmodified official release of Create: Sweat & Gears in a free modpack, with its license and notices intact. Linking to the official release is encouraged. This permission covers only rights held by CHRONED. Distribution of any third-party material remains subject to its own terms.
 
 Any separate reuse or modification of CHRONED’s original artwork requires permission, except where applicable law allows it. These artwork terms do not limit the MIT rights granted for code.
 
