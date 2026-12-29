@@ -6,7 +6,7 @@ Create: Sweat & Gears is an unofficial add-on for [Create](https://modrinth.com/
 
 ## Install
 
-Install the mod and its dependencies on both the client and the server. These are the versions used for the first alpha.
+Install the mod and its dependencies on both the client and the server.
 
 | Component | Version |
 | --- | --- |
@@ -14,9 +14,15 @@ Install the mod and its dependencies on both the client and the server. These ar
 | Java | 21 |
 | NeoForge | 21.1.219 |
 | [Create](https://modrinth.com/mod/create) | 6.0.10 |
-| [Streams Reflowing](https://modrinth.com/mod/oLS8HdJ1/version/qAtzf8W8) | 3.0.0-pre218, includes Reflowing Core |
+| Streams Reflowing (includes Reflowing Core) | [3.0.0-pre218](https://modrinth.com/mod/streams-reflowing/version/qAtzf8W8) (minimum) or [3.0.0-pre339](https://modrinth.com/mod/streams-reflowing/version/hm5G9EGY) (recommended) |
 
-Put `CreateSweatAndGears-1.21.1-NeoForge-0.1.0.jar` in the `mods` folder. When updating, remove the previous JAR first. Both names use the same mod ID. If you played a development build, back up your world first. The alpha uses the `createrealism` namespace and does not migrate items or blocks from earlier test builds.
+Put `CreateSweatAndGears-1.21.1-NeoForge-0.2.0.jar` in the `mods` folder. Keep only one version of the add-on installed.
+
+**Existing worlds** — Version 0.2.0 changes the mod ID from `createrealism` to `sweatandgears`. Back up your world and the old JAR. Migrate the save offline before opening it with 0.2.0 or start a new world. Loading an unconverted save can remove blocks and items.
+
+## Getting started
+
+The Hand Crank provides up to 64 SU at 8 RPM. Watch your stamina bar and take breaks to recover. Use a Mechanical Press to make iron sheets. A Windmill Bearing now needs six, three on each side of the original recipe.
 
 ## Build your first mill
 
@@ -45,7 +51,9 @@ Hold **W** over supported items for Ponder tutorials in English or Russian.
 
 Use JDK 21. Run `./gradlew build` on Linux or macOS, or `.\gradlew.bat build` in Windows PowerShell. The JAR appears in `build/libs/`.
 
-After changing recipes, registrations or Ponder text, run `./gradlew runData` and commit the updated files in `src/generated/resources/`. The public models use texture references from the installed Create mod. No local art pack is needed.
+Development builds and test runs use Streams Reflowing pre339 (API 15) by default. To check compilation against pre218 (API 14), run `./gradlew -Pstreams_version=qAtzf8W8 compileJava`. Use the same flag with `runClient` to test the older version.
+
+After changing recipes, registrations or Ponder text, run `./gradlew runData` and commit the updated files in `src/generated/resources/`. The JAR includes seven textures adapted by CHRONED for this add-on. Models load unchanged textures directly from the installed Create mod. No separate resource pack is needed.
 
 ## License and credits
 

@@ -1,8 +1,8 @@
 {
   "values": [
-    "createrealism:brass_cogwheel",
-    "createrealism:pillow_block_bearing",
-    "createrealism:water_drive",
-    "createrealism:wheel_speed_multiplier"
+    "sweatandgears:brass_cogwheel",
+    "sweatandgears:pillow_block_bearing",
+    "sweatandgears:water_drive",
+    "sweatandgears:wheel_speed_multiplier"
   ]
 }

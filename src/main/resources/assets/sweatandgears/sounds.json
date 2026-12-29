@@ -1,0 +1,18 @@
+{
+  "crank.inhale": {
+    "subtitle": "subtitles.sweatandgears.crank.breath",
+    "sounds": [
+      "sweatandgears:crank/inhale1",
+      "sweatandgears:crank/inhale2",
+      "sweatandgears:crank/inhale3"
+    ]
+  },
+  "crank.exhale": {
+    "subtitle": "subtitles.sweatandgears.crank.breath",
+    "sounds": [
+      "sweatandgears:crank/exhale1",
+      "sweatandgears:crank/exhale2",
+      "sweatandgears:crank/exhale3"
+    ]
+  }
+}

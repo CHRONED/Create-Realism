@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "sweatandgears:block/water_drive",
+      "y": 90
+    },
+    "axis=y": {
+      "model": "sweatandgears:block/water_drive",
+      "x": 90
+    },
+    "axis=z": {
+      "model": "sweatandgears:block/water_drive"
+    }
+  }
+}

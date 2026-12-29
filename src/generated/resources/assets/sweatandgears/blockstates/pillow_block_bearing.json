@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "sweatandgears:block/pillow_block_bearing"
+    },
+    "axis=z": {
+      "model": "sweatandgears:block/pillow_block_bearing",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "minecraft:block/block",
+  "loader": "neoforge:composite",
+  "textures": {
+    "particle": "sweatandgears:block/multiplier_casing"
+  },
+  "children": {
+    "casing": {
+      "parent": "sweatandgears:block/wheel_speed_multiplier"
+    },
+    "cog": {
+      "parent": "sweatandgears:block/wheel_speed_multiplier/cog"
+    },
+    "front": {
+      "parent": "sweatandgears:block/wheel_speed_multiplier/shaft_half"
+    },
+    "back": {
+      "parent": "sweatandgears:block/wheel_speed_multiplier/shaft_half",
+      "transform": {
+        "rotation": [0, 180, 0],
+        "origin": "center"
+      }
+    }
+  }
+}

@@ -35,9 +35,15 @@ jobs:
           unzip -p "$jar" LICENSE.md | cmp - LICENSE.md
           unzip -p "$jar" META-INF/neoforge.mods.toml | grep -Fx 'license = "Create: Sweat & Gears License"'
           unzip -p "$jar" META-INF/neoforge.mods.toml | grep -Fx 'displayName = "Create: Sweat & Gears"'
-          unzip -p "$jar" META-INF/neoforge.mods.toml | grep -Fx 'modId = "createrealism"'
+          unzip -p "$jar" META-INF/neoforge.mods.toml | grep -Fx 'modId = "sweatandgears"'
           unzip -Z1 "$jar" > "$RUNNER_TEMP/entries"
-          if grep -E '(^local/|\.bbmodel$|/(bearing_face|gearbox|main_drive|multiplier_casing|multiplier_side|reinforced_cogwheel|side_water_drive)\.png$)' "$RUNNER_TEMP/entries"; then
-            echo "Local artwork is present in the public JAR."
+          if grep -E '(^local/|\.bbmodel$|^assets/create/textures/)' "$RUNNER_TEMP/entries"; then
+            echo "Unexpected source files or bundled Create textures in the JAR."
             exit 1
           fi
+          for texture in bearing_face gearbox main_drive multiplier_casing multiplier_side reinforced_cogwheel side_water_drive; do
+            path="assets/sweatandgears/textures/block/$texture.png"
+            unzip -p "$jar" "$path" | cmp - "src/main/resources/$path"
+          done
+      - name: Check compilation against Streams Reflowing pre218 (API 14)
+        run: ./gradlew --no-daemon -Pstreams_version=qAtzf8W8 compileJava

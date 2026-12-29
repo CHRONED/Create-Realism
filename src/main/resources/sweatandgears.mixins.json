@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.sweatandgears.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CogwheelLoadMixin",
+    "CogwheelRotationMixin",
+    "HandCrankBlockMixin",
+    "HandCrankBlockEntityMixin",
+    "HandCrankStressMixin",
+    "WaterWheelBlockEntityMixin",
+    "WindmillBearingBlockEntityMixin"
+  ],
+  "client": [
+    "HandCrankPonderMixin",
+    "CrankMouseMixin",
+    "CrankHandMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

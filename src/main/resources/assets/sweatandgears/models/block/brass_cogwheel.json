@@ -1,0 +1,7 @@
+{
+  "parent": "sweatandgears:block/reinforced_cogwheel",
+  "textures": {
+    "1_2": "sweatandgears:block/reinforced_cogwheel",
+    "particle": "sweatandgears:block/reinforced_cogwheel"
+  }
+}

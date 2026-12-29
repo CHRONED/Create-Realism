@@ -1,0 +1,212 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#cover",
+    "socket": "sweatandgears:block/gearbox",
+    "side": "sweatandgears:block/side_water_drive",
+    "cover": "sweatandgears:block/main_drive"
+  },
+  "elements": [
+    {
+      "name": "Core",
+      "from": [2, 2, 0.95],
+      "to": [14, 14, 15.05],
+      "faces": {
+        "north": { "uv": [2, 2, 14, 14], "texture": "#socket" },
+        "south": { "uv": [2, 2, 14, 14], "texture": "#socket" }
+      }
+    },
+    {
+      "name": "Side W",
+      "from": [0, 2, 0],
+      "to": [2, 14, 16],
+      "faces": {
+        "north": { "uv": [14, 2, 16, 14], "texture": "#socket" },
+        "east": { "uv": [2, 0, 14, 16], "rotation": 270, "texture": "#side" },
+        "south": { "uv": [0, 2, 2, 14], "texture": "#socket" },
+        "west": { "uv": [2, 0, 14, 16], "rotation": 270, "texture": "#side" }
+      }
+    },
+    {
+      "name": "Side E",
+      "from": [14, 2, 0],
+      "to": [16, 14, 16],
+      "faces": {
+        "north": { "uv": [0, 2, 2, 14], "texture": "#socket" },
+        "east": { "uv": [2, 0, 14, 16], "rotation": 90, "texture": "#side" },
+        "south": { "uv": [14, 2, 16, 14], "texture": "#socket" },
+        "west": { "uv": [2, 0, 14, 16], "rotation": 270, "texture": "#side" }
+      }
+    },
+    {
+      "name": "Rim N",
+      "from": [0, 14, 0],
+      "to": [16, 16, 2],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 2], "texture": "#cover" },
+        "east": { "uv": [0, 0, 2, 2], "texture": "#cover" },
+        "south": { "uv": [0, 0, 16, 2], "texture": "#cover" },
+        "west": { "uv": [0, 0, 2, 2], "texture": "#cover" },
+        "up": { "uv": [0, 0, 16, 2], "texture": "#cover" },
+        "down": { "uv": [0, 14, 16, 16], "texture": "#cover" }
+      }
+    },
+    {
+      "name": "Brace N",
+      "from": [0, 14, 2],
+      "to": [16, 15.5, 5],
+      "faces": {
+        "east": { "uv": [0, 4, 3, 5], "texture": "#cover" },
+        "south": { "uv": [0, 4, 16, 5], "texture": "#cover" },
+        "west": { "uv": [0, 4, 3, 5], "texture": "#cover" },
+        "up": { "uv": [0, 2, 16, 5], "texture": "#cover" },
+        "down": { "uv": [0, 11, 16, 14], "texture": "#cover" }
+      }
+    },
+    {
+      "name": "Wood W",
+      "from": [0, 14, 5],
+      "to": [5, 15, 11],
+      "faces": {
+        "east": { "uv": [0, 4, 6, 5], "texture": "#cover" },
+        "west": { "uv": [0, 4, 6, 5], "texture": "#cover" },
+        "up": { "uv": [0, 5, 5, 11], "texture": "#cover" },
+        "down": { "uv": [0, 5, 5, 11], "texture": "#cover" }
+      }
+    },
+    {
+      "name": "Zinc",
+      "from": [5, 14, 5],
+      "to": [11, 16, 11],
+      "faces": {
+        "north": { "uv": [5, 5, 11, 6], "texture": "#cover" },
+        "east": { "uv": [5, 5, 11, 6], "texture": "#cover" },
+        "south": { "uv": [5, 5, 11, 6], "texture": "#cover" },
+        "west": { "uv": [5, 5, 11, 6], "texture": "#cover" },
+        "up": { "uv": [5, 5, 11, 11], "texture": "#cover" },
+        "down": { "uv": [5, 5, 11, 11], "texture": "#cover" }
+      }
+    },
+    {
+      "name": "Wood E",
+      "from": [11, 14, 5],
+      "to": [16, 15, 11],
+      "faces": {
+        "east": { "uv": [0, 4, 6, 5], "texture": "#cover" },
+        "west": { "uv": [0, 4, 6, 5], "texture": "#cover" },
+        "up": { "uv": [11, 5, 16, 11], "texture": "#cover" },
+        "down": { "uv": [11, 5, 16, 11], "texture": "#cover" }
+      }
+    },
+    {
+      "name": "Brace S",
+      "from": [0, 14, 11],
+      "to": [16, 15.5, 14],
+      "faces": {
+        "north": { "uv": [0, 4, 16, 5], "texture": "#cover" },
+        "east": { "uv": [0, 4, 3, 5], "texture": "#cover" },
+        "west": { "uv": [0, 4, 3, 5], "texture": "#cover" },
+        "up": { "uv": [0, 11, 16, 14], "texture": "#cover" },
+        "down": { "uv": [0, 2, 16, 5], "texture": "#cover" }
+      }
+    },
+    {
+      "name": "Rim S",
+      "from": [0, 14, 14],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 2], "texture": "#cover" },
+        "east": { "uv": [0, 0, 2, 2], "texture": "#cover" },
+        "south": { "uv": [0, 0, 16, 2], "texture": "#cover" },
+        "west": { "uv": [0, 0, 2, 2], "texture": "#cover" },
+        "up": { "uv": [0, 14, 16, 16], "texture": "#cover" },
+        "down": { "uv": [0, 0, 16, 2], "texture": "#cover" }
+      }
+    },
+    {
+      "name": "Rim N",
+      "from": [0, 0, 0],
+      "to": [16, 2, 2],
+      "faces": {
+        "north": { "uv": [0, 2, 16, 0], "texture": "#cover" },
+        "east": { "uv": [0, 2, 2, 0], "texture": "#cover" },
+        "south": { "uv": [0, 2, 16, 0], "texture": "#cover" },
+        "west": { "uv": [0, 2, 2, 0], "texture": "#cover" },
+        "up": { "uv": [0, 16, 16, 14], "texture": "#cover" },
+        "down": { "uv": [0, 2, 16, 0], "texture": "#cover" }
+      }
+    },
+    {
+      "name": "Brace N",
+      "from": [0, 0.5, 2],
+      "to": [16, 2, 5],
+      "faces": {
+        "east": { "uv": [0, 5, 3, 4], "texture": "#cover" },
+        "south": { "uv": [0, 5, 16, 4], "texture": "#cover" },
+        "west": { "uv": [0, 5, 3, 4], "texture": "#cover" },
+        "up": { "uv": [0, 14, 16, 11], "texture": "#cover" },
+        "down": { "uv": [0, 5, 16, 2], "texture": "#cover" }
+      }
+    },
+    {
+      "name": "Wood W",
+      "from": [0, 1, 5],
+      "to": [5, 2, 11],
+      "faces": {
+        "east": { "uv": [0, 5, 6, 4], "texture": "#cover" },
+        "west": { "uv": [0, 5, 6, 4], "texture": "#cover" },
+        "up": { "uv": [0, 11, 5, 5], "texture": "#cover" },
+        "down": { "uv": [0, 11, 5, 5], "texture": "#cover" }
+      }
+    },
+    {
+      "name": "Zinc",
+      "from": [5, 0, 5],
+      "to": [11, 2, 11],
+      "faces": {
+        "north": { "uv": [5, 6, 11, 5], "texture": "#cover" },
+        "east": { "uv": [5, 6, 11, 5], "texture": "#cover" },
+        "south": { "uv": [5, 6, 11, 5], "texture": "#cover" },
+        "west": { "uv": [5, 6, 11, 5], "texture": "#cover" },
+        "up": { "uv": [5, 11, 11, 5], "texture": "#cover" },
+        "down": { "uv": [5, 11, 11, 5], "texture": "#cover" }
+      }
+    },
+    {
+      "name": "Wood E",
+      "from": [11, 1, 5],
+      "to": [16, 2, 11],
+      "faces": {
+        "east": { "uv": [0, 5, 6, 4], "texture": "#cover" },
+        "west": { "uv": [0, 5, 6, 4], "texture": "#cover" },
+        "up": { "uv": [11, 11, 16, 5], "texture": "#cover" },
+        "down": { "uv": [11, 11, 16, 5], "texture": "#cover" }
+      }
+    },
+    {
+      "name": "Brace S",
+      "from": [0, 0.5, 11],
+      "to": [16, 2, 14],
+      "faces": {
+        "north": { "uv": [0, 5, 16, 4], "texture": "#cover" },
+        "east": { "uv": [0, 5, 3, 4], "texture": "#cover" },
+        "west": { "uv": [0, 5, 3, 4], "texture": "#cover" },
+        "up": { "uv": [0, 5, 16, 2], "texture": "#cover" },
+        "down": { "uv": [0, 14, 16, 11], "texture": "#cover" }
+      }
+    },
+    {
+      "name": "Rim S",
+      "from": [0, 0, 14],
+      "to": [16, 2, 16],
+      "faces": {
+        "north": { "uv": [0, 2, 16, 0], "texture": "#cover" },
+        "east": { "uv": [0, 2, 2, 0], "texture": "#cover" },
+        "south": { "uv": [0, 2, 16, 0], "texture": "#cover" },
+        "west": { "uv": [0, 2, 2, 0], "texture": "#cover" },
+        "up": { "uv": [0, 2, 16, 0], "texture": "#cover" },
+        "down": { "uv": [0, 16, 16, 14], "texture": "#cover" }
+      }
+    }
+  ]
+}
